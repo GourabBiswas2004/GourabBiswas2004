@@ -1,9 +1,5 @@
 <!-- 🔥 HERO BANNER -->
-<p align="center">
-  <img src="https://i.ibb.co/your-banner-image.png" alt="banner" width="100%" />
-</p>
 
-<h1 align="center">Hi 👋, I'm Gourab Biswas</h1>
 
 <h3 align="center">
 Passionate about solving real-world problems through code 🚀 <br>
