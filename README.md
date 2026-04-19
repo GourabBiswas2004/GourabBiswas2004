@@ -1,6 +1,4 @@
-<!-- 🔥 HERO BANNER -->
-
-
+![logo](https://github.com/GourabBiswas2004/GourabBiswas2004/blob/main/Hey!%20I%20am%20Gourab%20Biswas.gif)
 <h3 align="center">
 Passionate about solving real-world problems through code 🚀 <br>
 Exploring Machine Learning, Generative AI & Creative Development
